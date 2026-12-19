@@ -1,6 +1,6 @@
 # ☕ 카페 아틀리에
 
-마신 순간을 차곡차곡 남기는 김경환 님의 카페 시음 도감. 외부 CDN 없는 단일 `index.html`과 최적화한 사진 5장으로 이루어져 있어요.
+마신 순간을 차곡차곡 남기는 김경환 님의 카페 시음 도감. 외부 CDN 없는 단일 `index.html`과 최적화한 사진 6장으로 이루어져 있어요.
 
 - 주소: https://whdhrdus07-beep.github.io/cafe-atelier/
 - 로컬 실행: `python3 -m http.server 8000` → http://localhost:8000/
@@ -8,9 +8,10 @@
 ## 구성
 
 - `index.html` — 인라인 CSS·JS만 쓰는 단일 HTML (데스크톱·모바일 반응형)
-- `assets/` — 시드 기록 사진 5장 (긴 변 1200px 이하 JPEG, 품질 82)
+- `assets/` — 시드 기록 사진 6장 (긴 변 1200px 이하 JPEG, 품질 82)
   - `homemade-latte-1.jpg` — 2호 · 탐앤탐스 메이슨 자에 담긴 홈메이드 바닐라 빈 라떼 정면
   - `homemade-latte-2.jpg` — 2호 · 손에 들고 바닐라 빈 점들이 콕콕 박힌 모습
+  - `homemade-latte-3.jpg` — 2호 · 휘핑크림을 얹은 모습
   - `latte-top.jpg` — 1호 · 위에서 본 바닐라빈 딥 라떼
   - `latte-side.jpg` — 1호 · 옆모습
   - `collab-poster.jpg` — 1호 · EDIYA COFFEE × 데뷔 못 하면 죽는 병 걸림 콜라보 포스터
@@ -27,6 +28,7 @@
 - 브라우저 `localStorage` 키는 `ca.*` 계열을 씁니다 (`ca.records.v1`).
   - 처음 열면 2호(홈메이드 바닐라 빈 라떼 · ICE · 2026-12-19)와 1호(이디야커피 바닐라빈 딥 라떼 · ICE · 2026-12-18) 기록이 시드로 저장됩니다.
   - 이미 기록이 있는 브라우저에도 빠진 시드 기록(2호)은 자동으로 한 번 합쳐지고, 사용자가 지운 시드는 `ca.deletedSeeds.v1`에 남겨 되살리지 않습니다.
+  - 시드가 개정되면(`seedRev` 상승, 예: 2호 휘핑크림 사진 추가 → `seedRev: 2`) 아직 손대지 않은 옛 시드 기록만 새 시드로 갈아 끼웁니다. 사용자가 직접 고친 기록(`updatedAt`이 `createdAt`과 달라진 기록)은 덮어쓰지 않습니다.
   - 업로드한 사진은 가로 최대 1000px · JPEG(품질 0.72, 90만 자를 넘으면 0.55)로 줄여 기록에 함께 담습니다. 기록당 최대 6장.
 - **🔄 동기화** — 아틀리에 공용 구글 시트(`site_key: cafe-atelier`)
   - 방문자 랜덤 코드 동기화(`guest_save` / `guest_load` · `?` 도움말 · 개인정보 미수집 안내)
