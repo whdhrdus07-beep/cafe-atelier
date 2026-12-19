@@ -709,7 +709,7 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
 
   <footer class="foot">
     <div>시음 기록과 사진은 이 브라우저(localStorage)에만 저장돼요. 🔄 동기화로 다른 기기와 이어 쓰거나 JSON 파일로 백업할 수 있어요.</div>
-    <div class="stamp">CAFE ATELIER · v1.0 · 1호 기록 2026-12-18 이디야커피 바닐라빈 딥 라떼</div>
+    <div class="stamp">CAFE ATELIER · v1.1 · 2호 기록 2026-12-19 홈메이드 바닐라 빈 라떼 · 1호 2026-12-18 이디야커피 바닐라빈 딥 라떼</div>
     <nav class="fnav" aria-label="패밀리 사이트">
       <span>FAMILY</span>
       <a href="https://whdhrdus07-beep.github.io/free-hub/">무료 정보 허브</a>
@@ -749,11 +749,34 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
     {key:'depth',      label:'풍미 진하기',     emoji:'🌰', hint:'향과 맛의 농도'},
     {key:'texture',    label:'거품·텍스처',     emoji:'🫧', hint:'거품의 결'}
   ];
-  var TAG_PRESETS = ['바닐라빈','고소한 곡물','죠리퐁','크리미','달콤한 여운','진한 에스프레소','캐러멜','초콜릿','고소한 견과','우유 거품','부드러운 목넘김','꽃향','과일향','산뜻함','묵직함','말차','홍차','시나몬','메이플','담백함'];
+  var TAG_PRESETS = ['바닐라빈','고소한 곡물','죠리퐁','크리미','달콤한 여운','진한 에스프레소','캐러멜','초콜릿','고소한 견과','헤이즐넛','우유 거품','부드러운 목넘김','꽃향','과일향','산뜻함','묵직함','말차','홍차','시나몬','메이플','담백함','홈카페'];
   var REVISITS = ['또 마시고 싶어요','한 번은 괜찮아요','아쉬웠어요'];
   var EXPRESSIONS = ['진하게 올라오는 바닐라빈 향','풍성한 우유 거품이 입술에 부드럽게 닿는다','죠리퐁 같은 고소한 곡물 뉘앙스','텁텁함 없이 매끄럽게 넘어간다','끝까지 달콤한 여운이 남는다'];
 
-  var SEED = {
+  var SEED = [
+    {
+    id:'r-seed-2', no:2,
+    cafe:'홈메이드', menu:'바닐라 빈 라떼', temp:'ICE', date:'2026-12-19', rating:4.5,
+    senses:{sweetness:3.5, body:3.5, smoothness:5.0, depth:3.5, texture:4.0},
+    tags:['바닐라빈','부드러운 목넘김','죠리퐁','헤이즐넛','홈카페'],
+    quote:'바닐라의 연한향이 올라오며 목넘김이 부드럽고 죠리퐁 맛이 나려할때면 헤이즐넛 향으로 넘어간다 바닐라 빈의 점들이 콕콕 박혀있다',
+    story:{
+      first:'탐앤탐스 메이슨 자에 담긴 라떼를 한 모금 기울이자 연하게 올라오는 바닐라 향이 은은하게 코를 스쳤어요. 자극적이지 않고 포근한 첫인상에, 얼음이 둥둥 뜬 잔을 따라 목넘김도 처음부터 부드럽게 미끄러집니다.',
+      middle:'혀 위에서 고소한 죠리퐁 같은 곡물 맛이 올라오려는 찰나, 어느새 부드러운 헤이즐넛 향으로 슬며시 넘어가요. 달콤함이 무겁게 남지 않고 두 향이 자연스럽게 이어지는 흐름이 재미있습니다.',
+      finish:'잔을 들어 올리면 투명한 자 벽에 바닐라 빈의 점들이 콕콕 박혀 있는 게 눈에 들어와요. 마시는 내내 깔끔하고 부드러운 목넘김이 이어지고, 끝에는 은은한 바닐라·헤이즐넛 여운이 입안에 잔잔하게 남습니다.'
+    },
+    storyMode:'split', storyFree:'',
+    mood:'집 책상 앞, 모니터를 등지고 앉아 탐앤탐스 메이슨 자에 담아 마시는 홈카페 한 잔. 직접 만들어 마신다는 것만으로도 하루가 조금 특별해지는 분위기예요.',
+    pairing:'아몬드 쿠키나 플레인 크래커처럼 담백하고 고소한 간식과 잘 어울려요. 아무것도 곁들이지 않고 천천히 음미해도 좋아요.',
+    revisit:'또 마시고 싶어요',
+    collabName:'', collabGoods:'', collabMemo:'',
+    photos:[
+      {src:'assets/homemade-latte-1.jpg', cap:'탐앤탐스 메이슨 자에 담긴 홈메이드 바닐라 빈 라떼 — 얼음이 반짝이는 정면 모습'},
+      {src:'assets/homemade-latte-2.jpg', cap:'손에 들어 올린 모습 — 자 벽에 바닐라 빈 조각들이 콕콕 박혀 있다'}
+    ],
+    createdAt:'2026-12-19T17:56:00+09:00', updatedAt:'2026-12-19T17:56:00+09:00'
+    },
+    {
     id:'r-seed-1', no:1,
     cafe:'이디야커피', menu:'바닐라빈 딥 라떼', temp:'ICE', date:'2026-12-18', rating:4.5,
     senses:{sweetness:4.0, body:4.0, smoothness:5.0, depth:4.5, texture:4.5},
@@ -777,7 +800,10 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
       {src:'assets/collab-poster.jpg', cap:'매장에 붙어 있던 EDIYA COFFEE × 데뷔 못 하면 죽는 병 걸림 콜라보 포스터'}
     ],
     createdAt:'2026-12-18T17:50:00+09:00', updatedAt:'2026-12-18T17:50:00+09:00'
-  };
+    }
+  ];
+  var SEED_IDS = SEED.map(function(s){ return s.id; });
+  var DELETED_SEED_KEY = 'ca.deletedSeeds.v1';
 
   var records = [];
   var filter = {q:'', cafe:'', temp:'', collab:''};
@@ -860,20 +886,45 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
   }
 
   /* ---------- 저장소 ---------- */
+  function readDeletedSeeds(){
+    try{
+      var a = JSON.parse(localStorage.getItem(DELETED_SEED_KEY) || '[]');
+      return Array.isArray(a) ? a.map(String) : [];
+    }catch(e){ return []; }
+  }
+  function markSeedDeleted(id){
+    if(SEED_IDS.indexOf(id) < 0) return;
+    var d = readDeletedSeeds();
+    if(d.indexOf(id) < 0){ d.push(id); try{ localStorage.setItem(DELETED_SEED_KEY, JSON.stringify(d)); }catch(e){} }
+  }
+  /* 새로 추가된 시드 기록을 기존 저장소에도 한 번 합쳐요. 사용자가 지운 시드는 되살리지 않아요. */
+  function mergeNewSeeds(arr){
+    var deleted = readDeletedSeeds();
+    var have = {};
+    arr.forEach(function(r){ have[r.id] = 1; });
+    var add = [];
+    SEED.forEach(function(s){
+      if(!have[s.id] && deleted.indexOf(s.id) < 0) add.push(deepCopy(s));
+    });
+    if(!add.length) return arr;
+    var merged = add.concat(arr);
+    try{ localStorage.setItem(STORE_KEY, JSON.stringify(merged)); }catch(e){}
+    return merged;
+  }
   function readStore(){
     var raw = null;
     try{ raw = localStorage.getItem(STORE_KEY); }catch(e){ raw = null; }
     if(raw === null){
-      var seed = [deepCopy(SEED)];
+      var seed = deepCopy(SEED);
       try{ localStorage.setItem(STORE_KEY, JSON.stringify(seed)); }catch(e){}
       return seed;
     }
     try{
       var arr = JSON.parse(raw);
       if(!Array.isArray(arr)) return [];
-      return arr.map(normalizeRecord).filter(Boolean);
+      return mergeNewSeeds(arr.map(normalizeRecord).filter(Boolean));
     }catch(e){
-      return [deepCopy(SEED)];
+      return deepCopy(SEED);
     }
   }
   function persist(){
@@ -1168,6 +1219,7 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
     if(!rec) return;
     if(!window.confirm(rec.no + '호 기록(' + rec.cafe + ' ' + rec.menu + ')을 삭제할까요? 되돌릴 수 없어요.')) return;
     records = records.filter(function(x){ return x.id !== id; });
+    markSeedDeleted(id);
     persist();
     closeDetail();
     if(editingId === id) resetForm();
@@ -1665,6 +1717,10 @@ html.hwani-owner [data-owner-only]{display:inline-flex !important}
       if(!recs.length){ toast('불러올 기록이 없어요.', true); return; }
       if(!window.confirm('백업 파일의 기록 ' + recs.length + '잔으로 지금 기록(' + records.length + '잔)을 덮어쓸까요? 되돌릴 수 없어요.')) return;
       recs.forEach(function(r, i){ if(!r.no) r.no = i + 1; });
+      SEED_IDS.forEach(function(sid){
+        var still = recs.some(function(r){ return r.id === sid; });
+        if(!still) markSeedDeleted(sid);
+      });
       records = recs;
       persist();
       resetForm();
